@@ -6,7 +6,7 @@
 ## coremltools
 - [coremltools](https://pypi.python.org/pypi/coremltools)
   - open source python tool by apple that converts custom machine learning models into `.mlmodel`
-- three [requirements]((https://developer.apple.com/documentation/coreml/converting_trained_models_to_core_ml): 
+- three [requirements](https://developer.apple.com/documentation/coreml/converting_trained_models_to_core_ml):
   1. model type - broad machine learning technique used for training
   1. supported model - specific machine learning technique used for training
   1. supported tool - training framework or library used for training
