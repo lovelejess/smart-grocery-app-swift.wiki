@@ -27,4 +27,5 @@
 
 
 ## Vision Framework
-- 
+- domain specific framework that sits above the CoreML framework
+- capable of face tracking, face detection, text detection, shape detection, and barcode detection
