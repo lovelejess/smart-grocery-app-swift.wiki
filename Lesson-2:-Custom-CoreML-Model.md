@@ -10,3 +10,9 @@
   1. model type - broad machine learning technique used for training
   1. supported model - specific machine learning technique used for training
   1. supported tool - training framework or library used for training
+
+
+### Handy commands for Docker:
+
+* `docker run --rm -it -p 8888:8888 -v $(pwd)/notebook:/workspace/notebook convert-coreml`
+  * start docker container (`convert-coreml`) in interactive mode (`-it`) on port 8888 (`-p 8888`) and forward it to my container's port 8888 (`:8888`) and kill it when command is killed (`--rm`) and mount my local (`$(pwd)/notebook:`) to docker's (`/workspace/notebook`) 
