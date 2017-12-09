@@ -14,7 +14,7 @@
         - Available offline 
 - Can create your own training library and convert to .mlmodel
 
-## PreProcessing
+## Pre - Processing
 - Preprocess an image before performing a prediction
 - Creates the image in a suitable format
     - Color (RGB vs BGR)
